@@ -1,7 +1,7 @@
 
 
 void main () {
-  int number = 11;
+  int number = 10;
 
   if (number > 0) {
     print('$number is a positive number.');
